@@ -8,6 +8,7 @@ tells you which **files** the unread sectors belong to, and goes back for those 
 This is not a product. It is the toolkit that came out of one real recovery (a 2 TB WD Green with
 SMART status FAILED), cleaned up and published in case it saves someone else's family photos.
 Read [docs/METHOD.md](docs/METHOD.md) before pointing it at a disk you care about.
+If you work through an AI coding agent, [AGENTS.md](AGENTS.md) holds the safety rules it should follow.
 
 ## What it did on the disk it was written for
 
