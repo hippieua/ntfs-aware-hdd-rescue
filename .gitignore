@@ -1,0 +1,17 @@
+# disk images and imaging state - never commit these
+*.img
+*.osfdelta.*
+*.map.bin
+*.used.bin
+*.bad.txt
+*.state.json
+*.log
+*.tsv
+*.retry-sectors.txt
+*.scrape-chunks.txt
+*.done.txt
+*.png
+image/
+before-*/
+recovered/
+__pycache__/
